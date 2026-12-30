@@ -5,8 +5,6 @@ categories: [Study, ribosome_profiling]
 tags: [MiPepid, sORF]
 ---
 
-# MiPepid 설치 및 이해
-
 ## MiPepid에 대해 알아보자
 
 [MiPepid](https://github.com/MindAI/MiPepid)(**Mi**cro**pep**tide **id**entification tool)는 sORF(short Open Reading Frame)의 코딩 가능성을 머신러닝으로 예측하는 도구이다.

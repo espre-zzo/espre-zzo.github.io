@@ -2,7 +2,7 @@
 title: "GitHub 블로그 만들기 (2) - Chirpy 테마 설치 및 프로젝트 생성"
 date: 2026-02-15 14:10:00 +0900
 categories: [Blog, github_blog]
-tags: [github-github_blog, jekyll, chirpy]
+tags: [github_blog, jekyll, chirpy]
 ---
 
 Jekyll blog에는 여러가지 테마가 있는데, 그 중 **Chirpy** 테마의 경우 카테고리 분류, 다크 테마 등의 다양한 기능을 같이 제공해주기 때문에 이 글에서는 Chirpy theme을 기준으로 작성함.

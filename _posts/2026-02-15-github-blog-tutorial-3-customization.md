@@ -2,7 +2,7 @@
 title: "GitHub 블로그 만들기 (3) - 설정"
 date: 2026-02-15 14:20:00 +0900
 categories: [Blog, github_blog]
-tags: [github-github_blog, jekyll, chirpy, config]
+tags: [github_blog, jekyll, chirpy, config]
 ---
 
 ## 1. _config.yml 기본 설정

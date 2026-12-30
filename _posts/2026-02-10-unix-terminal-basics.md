@@ -9,7 +9,7 @@ tags: [unix, terminal, linux, bash, beginner]
 
 터미널에서 작업할 때 기본 용어를 알아두면 문제를 설명하거나 도움을 요청할 때 유용합니다.
 
-![terminal_intro.jpg](https://github.com/zzo-joe/ProbieGeek/assets/82928940/b3ddd321-a7dd-4821-ada9-8b8d3dddb994)
+![terminal_intro.jpg](https://github.com/espre-zzo/ProbieGeek/assets/82928940/b3ddd321-a7dd-4821-ada9-8b8d3dddb994)
 
 - **Prompt**: 명령어를 입력하는 위치 옆의 텍스트. 호스트명이나 현재 폴더 위치 등의 정보를 포함할 수 있습니다.
 - **Command**: 실행하려는 함수 또는 스크립트
@@ -365,4 +365,4 @@ $ ls -l
 
 ## Further Reading
 
-- [Summary of Unix commands](https://bioinformaticsworkbook.org/Appendix/Unix/UnixCheatSheet.html#gsc.tab=0)
+- [Summary of Unix commands](https://bioinformaticsworkbook.org/Appendix/Unix/UnixCheatSheet.html)

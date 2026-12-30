@@ -133,7 +133,7 @@ sudo nano /etc/rstudio/rserver.conf
 
 Add or modify:
 
-```ini, TOML
+```ini
 www-port=xxxx
 ```
 
@@ -147,7 +147,7 @@ Configure RStudio to prevent automatic session suspension or logout.
 sudo nano /etc/rstudio/rsession.conf
 ```
 
-```ini,TOML
+```ini
 # 0 = Unlimited (No timeout)
 session-timeout-minutes=0
 ```

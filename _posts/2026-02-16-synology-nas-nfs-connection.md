@@ -31,7 +31,8 @@ Before configuring the Ubuntu server, you must enable NFS on the NAS.
 
 1. Go to **Control Panel** > **Shared Folder**.
 2. Select the target folder (e.g., `Data`) and click **Edit**.
-3. Go to the **NFS Permissions** tab and click **Create**. 
+3. Go to the **NFS Permissions** tab and click **Create**.
+
 | Item | Value |
 |------|--------|
 | **Hostname/IP** | IP Address of the Ubuntu Server |

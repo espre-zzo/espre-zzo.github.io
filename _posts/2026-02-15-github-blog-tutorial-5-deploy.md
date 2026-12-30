@@ -2,7 +2,7 @@
 title: "GitHub 블로그 만들기 (5) - 배포"
 date: 2026-02-15 14:40:00 +0900
 categories: [Blog, github_blog]
-tags: [github-github_blog, jekyll]
+tags: [github_blog, jekyll]
 ---
 
 이제 로컬에서 작성한 markdown post를 실제 블로그에 게시하는 과정.
