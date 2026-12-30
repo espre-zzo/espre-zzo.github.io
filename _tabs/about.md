@@ -35,7 +35,7 @@ My analytical work focuses on **single-cell sequencing** and **ribosome profilin
 ## Publications
 
 1. Min Gyu Lee†, Hwamok Oh†, **Daeho Joe**, Seunghee Jeong, Sangwoo Kwak, Sujeong Chung, Jae Sung Noh, Yoon Young Jung, Hyunchae Sim, Sangkyu Lee, Ramesh Mariappan, Takbum Ohn, Antonio Gentilella, Chang-Young Jang\*, Jaecheol Lee\*, Jeung-Whan Han\*. PYGO2 determines the selective translation initiation in mitosis under the control of the CDK1/S6K1 signaling. *Nucleic Acids Res.* 2026, Accepted.
-2. Kangchan Choi†, Seungchan Choi†, **Daeho Joe**†, Yie-sung Seo, Jeehye Ham, Hannah Chung, Yousef Ramadan, Yong Serk Park\*. Myocarditis After mRNA Vaccination: A Metabolic–Innate Immune Cascade Centered on Lipid Nanoparticles. *Mediators Inflamm.* 2026, 2026, 8991922 (Review). [DOI](https://onlinelibrary.wiley.com/doi/10.1155/mi/8991922)
+2. Kangchan Choi†, Seungchan Choi†, **Daeho Joe**†, Yie-sung Seo, Jeehye Ham, Hannah Chung, Yousef Ramadan, Yong Serk Park\*. Myocarditis After mRNA Vaccination: A Metabolic–Innate Immune Cascade Centered on Lipid Nanoparticles. *Mediators Inflamm.* 2026, 8991922. [DOI](https://onlinelibrary.wiley.com/doi/10.1155/mi/8991922)
 3. Sang Ah Yi†, Ki Hong Nam†, Jihye Yun, Dongmin Gim, **Daeho Joe**, Yong Ho Kim, Han-Joo Kim, Jeung-Whan Han\*, Jaecheol Lee\*. Infection of Brain Organoids and 2D Cortical Neurons with SARS-CoV-2 Pseudovirus. *Viruses*. 2020, 12(9), 1004. [DOI](https://www.mdpi.com/1999-4915/12/9/1004)
 
 *(† Equal contribution, \* Corresponding / Co-corresponding author)*
