@@ -1,15 +1,27 @@
 #!/usr/bin/env bash
-# 새 글 생성:  bin/new-post.sh "글 제목" [slug]
+# 새 글 생성:  bin/new-post.sh [-d] [-p|-t] "글 제목" [slug]
 #   - slug을 안 주면 제목에서 영문/숫자만 뽑아 만든다 (한글 제목이면 slug을 직접 주는 게 좋다)
-#   - -d 옵션을 앞에 붙이면 _drafts 에 초안으로 만든다
+#   - -d / --draft  : _drafts 에 초안으로 생성
+#   - -p / --paper  : 논문 요약 템플릿 ([Study, Paper Summary])
+#   - -t / --travel : 여행 기록 템플릿 ([Blog, Travel])
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 DRAFT=false
-if [ "${1:-}" = "-d" ] || [ "${1:-}" = "--draft" ]; then DRAFT=true; shift; fi
+KIND="default"
+while [ $# -gt 0 ]; do
+  case "$1" in
+    -d|--draft)  DRAFT=true; shift ;;
+    -p|--paper)  KIND="paper"; shift ;;
+    -t|--travel) KIND="travel"; shift ;;
+    --)          shift; break ;;
+    -*)          echo "[x] 알 수 없는 옵션: $1"; echo 'Usage: bin/new-post.sh [-d] [-p|-t] "글 제목" [slug]'; exit 1 ;;
+    *)           break ;;
+  esac
+done
 
 TITLE="${1:-}"
-[ -n "$TITLE" ] || { echo 'Usage: bin/new-post.sh [-d] "글 제목" [slug]'; exit 1; }
+[ -n "$TITLE" ] || { echo 'Usage: bin/new-post.sh [-d] [-p|-t] "글 제목" [slug]'; exit 1; }
 
 SLUG="${2:-}"
 if [ -z "$SLUG" ]; then
@@ -32,7 +44,47 @@ else
 fi
 [ -e "$FILE" ] && { echo "[x] 이미 있는 파일입니다: $FILE"; exit 1; }
 
-cat > "$FILE" <<POST
+case "$KIND" in
+  paper)
+    cat > "$FILE" <<POST
+---
+title: "$TITLE"
+date: $STAMP
+categories: [Study, Paper Summary]
+tags: [paper]
+---
+
+## Paper Info
+
+- **Title**: 
+- **Journal / Year**: 
+- **DOI / Link**: 
+
+## Key Takeaways
+
+- 
+
+## Relevance to My Project & Notes
+
+- 
+POST
+    ;;
+  travel)
+    cat > "$FILE" <<POST
+---
+title: "$TITLE"
+date: $STAMP
+categories: [Blog, Travel]
+# Chirpy 카테고리는 최대 2단계이므로 세부 지역은 tags에 추가 (예: tags: [travel, japan])
+tags: [travel]
+---
+
+## Overview
+
+POST
+    ;;
+  *)
+    cat > "$FILE" <<POST
 ---
 title: "$TITLE"
 date: $STAMP
@@ -43,9 +95,12 @@ tags: []
 ## Overview
 
 POST
+    ;;
+esac
 
 echo "생성됨: $FILE"
 echo
 echo "자주 쓰는 categories:"
 echo "  [Programming, Ubuntu Server]   [Programming, Terminal]"
-echo "  [Blog, github_blog]            [Study, ribosome_profiling]"
+echo "  [Study, ribosome_profiling]    [Study, Paper Summary]"
+echo "  [Blog, github_blog]            [Blog, Travel]"
