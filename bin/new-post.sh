@@ -3,7 +3,7 @@
 #   - slug을 안 주면 제목에서 영문/숫자만 뽑아 만든다 (한글 제목이면 slug을 직접 주는 게 좋다)
 #   - -d / --draft  : _drafts 에 초안으로 생성
 #   - -p / --paper  : 논문 요약 템플릿 ([Study, Paper Summary])
-#   - -t / --travel : 여행 기록 템플릿 ([Blog, Travel])
+#   - -t / --travel : 여행 기록 템플릿 ([Travel, Sapporo travel])
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -74,8 +74,8 @@ POST
 ---
 title: "$TITLE"
 date: $STAMP
-categories: [Blog, Travel]
-# Chirpy 카테고리는 최대 2단계이므로 세부 지역은 tags에 추가 (예: tags: [travel, japan])
+categories: [Travel, Sapporo travel]
+# 다른 여행지 시리즈 작성 시 소분류만 변경 (예: [Travel, Jeju travel])
 tags: [travel]
 ---
 
@@ -103,4 +103,4 @@ echo
 echo "자주 쓰는 categories:"
 echo "  [Programming, Ubuntu Server]   [Programming, Terminal]"
 echo "  [Study, ribosome_profiling]    [Study, Paper Summary]"
-echo "  [Blog, github_blog]            [Blog, Travel]"
+echo "  [Study, github_blog]           [Travel, Sapporo travel]"

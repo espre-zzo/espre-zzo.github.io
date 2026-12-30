@@ -1,7 +1,7 @@
 ---
 title: "GitHub 블로그 만들기 (2) - Chirpy 테마 설치 및 프로젝트 생성"
 date: 2026-02-15 14:10:00 +0900
-categories: [Blog, github_blog]
+categories: [Study, github_blog]
 tags: [github_blog, jekyll, chirpy]
 ---
 

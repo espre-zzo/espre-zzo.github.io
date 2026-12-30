@@ -20,7 +20,7 @@ bin/new-post.sh "Ribosome profiling notes"              # slug 자동
 bin/new-post.sh "리보솜 프로파일링 정리" ribo-notes      # 한글 제목은 slug을 직접
 bin/new-post.sh -d "아직 공개 전" wip-post              # _drafts 에 초안으로
 bin/new-post.sh -p "Ribo-seq paper notes" ribo-paper-1  # 논문 요약 ([Study, Paper Summary])
-bin/new-post.sh -t "제주 여행 기록" jeju-trip            # 여행 기록 ([Blog, Travel])
+bin/new-post.sh -t "삿포로 여행 (1)" sapporo-travel-1   # 여행 기록 ([Travel, Sapporo travel])
 ```
 
 `_posts/YYYY-MM-DD-slug.md` 가 생기고 front matter가 채워집니다.
@@ -50,5 +50,5 @@ bin/publish.sh "Add ribosome profiling notes"
 - 예약 발행: front matter의 `date`를 미래로 두면 그날 이후 빌드에 공개됩니다.
   워크플로가 매일 05:00 UTC(14:00 KST)에 자동 재빌드하도록 되어 있습니다.
 - 자주 쓰는 categories: `[Programming, Ubuntu Server]`, `[Programming, Terminal]`,
-  `[Study, ribosome_profiling]`, `[Study, Paper Summary]`, `[Blog, Travel]`, `[Blog, github_blog]`
+  `[Study, ribosome_profiling]`, `[Study, Paper Summary]`, `[Study, github_blog]`, `[Travel, Sapporo travel]`
 - Chirpy 테마는 해당 카테고리를 가진 첫 포스트가 발행되면 `/categories/` 목록에 자동으로 폴더를 생성합니다.
